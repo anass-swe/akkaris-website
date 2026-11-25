@@ -15,8 +15,7 @@ This repository contains the source for the studio website and the current game 
 - Fruit Quest — [Google Play](https://play.google.com/store/apps/details?id=site.akkaris.fruitquest)
 - Flowline — [Google Play](https://play.google.com/store/apps/details?id=site.akkaris.flowline)
 - Splitline — [Google Play](https://play.google.com/store/apps/details?id=site.akkaris.splitline)
-- Smoke Streets (game, coming soon) — package `site.akkaris.smokestreets`
-- FitLogr (app, coming soon)
+- Smoke Streets — [Google Play](https://play.google.com/store/apps/details?id=site.akkaris.smokestreets)
 
 ## Links
 
@@ -36,7 +35,7 @@ Flowline is a calm "connect the dots, fill the board" puzzle game: 280 hand-made
 collections, a daily puzzle, three stars per level, hints and optional rewarded ads.
 
 Smoke Streets is a one-thumb car drift game: endless streets through five worlds, chasing the
-high score, with missions, a daily road and 15 cars to unlock (coming soon on Google Play).
+high score, with boost pads, cones to smash, missions and 15 cars to unlock.
 
 Fruit Quest is a relaxing triple tile match puzzle: 200 levels across ten fruit worlds, hidden fruit,
 a star clock with no time limit, boosters and a daily puzzle (version 2.0 replaced the earlier archery game).
@@ -45,6 +44,8 @@ a star clock with no time limit, boosters and a daily puzzle (version 2.0 replac
 
 1. Screenshots: 1080×1920 store shots converted with
    `sips -s format jpeg -s formatOptions 82 -Z 960 in.png --out assets/<game>/<name>.jpg` (~60-150 KB each).
+   Smoke Streets uses the captioned "popout" store shots (smoke-streets-content/store/screenshots/popout/en).
 2. Icon: the Play listing icon at 192 px, saved as `assets/<game>/icon-192.png`.
-3. Copy a `game-card` article in `index.html` (the `data-shots` strip needs no extra script) and a
+3. Copy a `game-card` article in `index.html` (newest game first, with the green `game-badge`;
+   give the card an `#id` accent in `style.css`). The `data-shots` strip needs no extra script. Add a
    `privacy-game-block` in `privacy.html`, then add it to the privacy page's quick links.
