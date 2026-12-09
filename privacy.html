@@ -622,7 +622,7 @@
   <div class="privacy-game-block" id="flowline">
 
     <div class="privacy-game-name">Flowline</div>
-    <div class="privacy-updated">Last updated: October 2026</div>
+    <div class="privacy-updated">Last updated: December 2026</div>
 
     <div class="privacy-section">
       <h3>Overview</h3>
@@ -655,6 +655,12 @@
           <strong>Usage statistics</strong> — Flowline uses
           Google Analytics for Firebase to learn how the game is played (for example which
           levels are too hard). See the Analytics section below for details.
+        </li>
+        <li>
+          <strong>Install measurement</strong> — Flowline includes Meta's app events SDK so
+          we can measure how many installs our own ads on Facebook and Instagram bring. Meta
+          receives that the app was installed and opened, with your advertising ID and device
+          information; no gameplay data. See the Meta section below for details.
         </li>
       </ul>
     </div>
@@ -725,6 +731,39 @@
     </div>
 
     <div class="privacy-section">
+      <h3>Ad measurement — Meta</h3>
+      <p>
+        We advertise Flowline on Facebook and Instagram. To learn which of these ads lead to
+        installs, the game includes the app events SDK of Meta Platforms, Inc. (Meta Platforms
+        Ireland Limited in the European region). When it is allowed, Meta receives:
+      </p>
+      <ul>
+        <li>That the app was installed and opened (no gameplay, levels or coins)</li>
+        <li>Device advertising identifier (Android Advertising ID)</li>
+        <li>Device information (model, OS version, language, time zone, screen size) and app version</li>
+        <li>IP address</li>
+      </ul>
+      <p style="margin-top:10px;">
+        Meta uses this data to measure and improve our ad campaigns and, under its own terms, to
+        show ads. It starts switched off. In the European Economic Area, the United Kingdom and
+        Switzerland it is switched on only if you accept Meta as an advertising partner in
+        Google's consent dialog; you can change that at any time in the game's
+        <strong>Settings → Privacy choices</strong>, and it switches off again. Elsewhere it is
+        on. If you told an earlier version of Flowline that you are under 16, it stays off.
+        Resetting or deleting your advertising ID in your device's
+        <strong>Settings → Google → Ads</strong> breaks the link to data already sent. If you
+        have a Facebook or Instagram account, you can also see and disconnect this data under
+        <strong>Your activity off Meta technologies</strong> in Meta's Accounts Center.
+      </p>
+      <p style="margin-top:10px;">
+        Meta's privacy policy:
+        <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">
+          facebook.com/privacy/policy
+        </a>
+      </p>
+    </div>
+
+    <div class="privacy-section">
       <h3>Analytics — Google Analytics for Firebase</h3>
       <p>
         Flowline uses Google Analytics for Firebase, operated by Google LLC, to understand
@@ -757,9 +796,12 @@
     <div class="privacy-section">
       <h3>Permissions</h3>
       <p>
-        Flowline requests Internet and network-state access, used to load advertisements
-        and send usage statistics, and the vibration permission for optional haptic
-        feedback, which you can turn off in the game's settings.
+        Flowline requests Internet and network-state access, used to load advertisements,
+        send usage statistics and measure installs; the advertising ID permission, used by
+        AdMob and Meta as described above; the notification permission, used only for the
+        optional daily reminders, which you can turn off in the game's settings or your
+        device's settings; and the vibration permission for optional haptic feedback, which
+        you can turn off in the game's settings.
       </p>
     </div>
 
@@ -792,6 +834,14 @@
           myaccount.google.com/data-and-privacy
         </a>.
       </p>
+      <p style="margin-top:10px;">
+        <strong>Deleting data held by Meta:</strong> we never receive your name or a Facebook
+        account from the game; Meta's data is tied only to your advertising ID. To delete it,
+        reset or delete your advertising ID (<strong>Settings → Google → Ads</strong>), disconnect
+        it under <strong>Your activity off Meta technologies</strong> if you have a Meta account,
+        or email us at <a href="mailto:contact@akkaris.site">contact@akkaris.site</a> and we will
+        help you with your request.
+      </p>
     </div>
 
     <div class="privacy-section">
@@ -805,6 +855,10 @@
         <li>
           <strong>Google Analytics for Firebase</strong> —
           <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privacy and Security in Firebase</a>
+        </li>
+        <li>
+          <strong>Meta app events (Facebook SDK)</strong> —
+          <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
         </li>
       </ul>
     </div>
