@@ -3,18 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Akkaris is an independent studio making free pick-up-and-play mobile games: Smoke Streets, Fruit Quest, Flowline and Splitline on Google Play.">
+  <meta name="description" content="Akkaris is an independent studio making free pick-up-and-play mobile games: Darb al-Kalimat, Smoke Streets, Fruit Quest and Flowline on Google Play.">
   <meta name="theme-color" content="#0c0e1d">
   <link rel="canonical" href="https://akkaris.site/">
   <meta property="og:title" content="Akkaris — Free games for one more go">
-  <meta property="og:description" content="Independent mobile games studio. Smoke Streets, Fruit Quest, Flowline and Splitline, free on Google Play.">
+  <meta property="og:description" content="Independent mobile games studio. Darb al-Kalimat, Smoke Streets, Fruit Quest and Flowline, free on Google Play.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://akkaris.site/">
   <meta property="og:image" content="https://akkaris.site/assets/smokestreets/feature.jpg">
   <title>Akkaris — Free games for one more go</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Noto+Kufi+Arabic:wght@800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <!-- Inline favicon SVG -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpolygon points='32,4 56,32 32,46 8,32' fill='%23F2A623'/%3E%3Cpolygon points='32,18 50,32 32,60 14,32' fill='%231a1a24' opacity='.88'/%3E%3Ccircle cx='32' cy='32' r='4' fill='%23F2A623'/%3E%3C/svg%3E">
@@ -81,10 +81,10 @@
       </div>
       <a href="#games" class="hero-live" aria-label="Four games on Google Play">
         <span class="hero-live-icons" aria-hidden="true">
+          <img src="assets/darb/icon-192.png" alt="" width="44" height="44">
           <img src="assets/smokestreets/icon-192.png" alt="" width="44" height="44">
           <img src="assets/fruitquest/icon-192.png?v=2" alt="" width="44" height="44">
           <img src="assets/flowline/icon-192.png" alt="" width="44" height="44">
-          <img src="assets/splitline/icon-192.png" alt="" width="44" height="44">
         </span>
         <span class="hero-live-text">4 games<br><span>on Google Play</span></span>
       </a>
@@ -107,8 +107,8 @@
 <!-- ── MARQUEE ─────────────────────────────────────────── -->
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track">
-    <span>One-thumb drift</span><span>Tile match</span><span>Dot connect</span><span>One-tap arcade</span><span>Free to play</span><span>Plays offline</span><span>No account</span>
-    <span>One-thumb drift</span><span>Tile match</span><span>Dot connect</span><span>One-tap arcade</span><span>Free to play</span><span>Plays offline</span><span>No account</span>
+    <span>One-thumb drift</span><span>Tile match</span><span>Dot connect</span><span>Arabic word puzzle</span><span>Free to play</span><span>Plays offline</span><span>No account</span>
+    <span>One-thumb drift</span><span>Tile match</span><span>Dot connect</span><span>Arabic word puzzle</span><span>Free to play</span><span>Plays offline</span><span>No account</span>
   </div>
 </div>
 
@@ -123,7 +123,76 @@
 
     <div class="games-grid">
 
-      <!-- SMOKE STREETS (newest game first) -->
+      <!-- DARB AL-KALIMAT (newest game first) -->
+      <article class="game-card" id="darb">
+        <div class="game-card-visual">
+          <div class="game-preview preview-darb">
+            <div class="shots" data-shots role="region" aria-label="Darb al-Kalimat screenshots">
+              <div class="shots-track" tabindex="0">
+                <img src="assets/darb/swipe.jpg" alt="Swipe the letters to make words: a Paris crossword in progress" width="540" height="960" loading="lazy">
+                <img src="assets/darb/photos.jpg" alt="A real photo of the Eiffel Tower unlocked after a level" width="540" height="960" loading="lazy">
+                <img src="assets/darb/album.jpg" alt="The Cairo album with all five photos collected" width="540" height="960" loading="lazy">
+                <img src="assets/darb/journey.jpg" alt="The journey map through 20 cities" width="540" height="960" loading="lazy">
+                <img src="assets/darb/levels.jpg" alt="A seven-letter wheel and a big crossword in Tokyo" width="540" height="960" loading="lazy">
+                <img src="assets/darb/daily.jpg" alt="The daily puzzle with a 12-day streak" width="540" height="960" loading="lazy">
+                <img src="assets/darb/meaning.jpg" alt="Tap any word to see its meaning" width="540" height="960" loading="lazy">
+                <img src="assets/darb/gift.jpg" alt="The daily gift of free coins" width="540" height="960" loading="lazy">
+              </div>
+              <button class="shots-btn shots-prev" type="button" aria-label="Previous screenshot">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button class="shots-btn shots-next" type="button" aria-label="Next screenshot">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+            <div class="game-badge">New!</div>
+          </div>
+        </div>
+        <div class="game-card-body">
+          <div class="game-head">
+            <img class="game-icon" src="assets/darb/icon-192.png" alt="" width="64" height="64" loading="lazy">
+            <div>
+              <h3 class="game-title">Darb al-Kalimat <span class="game-title-ar" lang="ar" dir="rtl">درب الكلمات</span></h3>
+              <div class="game-subtitle">Arabic word crossword</div>
+            </div>
+          </div>
+          <div class="game-meta">
+            <span class="game-tag">Word</span>
+            <span class="game-tag">Crossword</span>
+            <span class="game-tag">Offline</span>
+          </div>
+          <p class="game-desc">
+            Swipe the letters of the wheel to make Arabic words and fill the crossword. Every
+            level brings you closer to a new city on a journey through 20 of them, from Cairo
+            and Marrakech to Paris and Tokyo, and every four levels unlock a real photo for your
+            album. 400 levels from three letters to seven, a daily puzzle, the meaning of every
+            word you find, and no timer: play at your own pace.
+          </p>
+          <div class="game-details">
+            <div class="game-detail">
+              <span class="detail-label">Platform</span>
+              <span class="detail-value">Android</span>
+            </div>
+            <div class="game-detail">
+              <span class="detail-label">Levels</span>
+              <span class="detail-value">400 + daily</span>
+            </div>
+            <div class="game-detail">
+              <span class="detail-label">Price</span>
+              <span class="detail-value">Free · offline</span>
+            </div>
+          </div>
+          <div class="game-actions">
+            <a href="https://play.google.com/store/apps/details?id=site.akkaris.splitline" class="store-badge-link"
+               aria-label="Get Darb al-Kalimat on Google Play" target="_blank" rel="noopener noreferrer">
+              <img src="assets/store/google-play-badge.svg" alt="Get it on Google Play" class="store-badge-img" loading="lazy">
+            </a>
+            <a href="privacy.html#darb" class="text-link">Privacy policy</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- SMOKE STREETS -->
       <article class="game-card" id="smokestreets">
         <div class="game-card-visual">
           <div class="game-preview preview-smokestreets">
@@ -145,7 +214,6 @@
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </button>
             </div>
-            <div class="game-badge">New!</div>
           </div>
         </div>
         <div class="game-card-body">
@@ -320,71 +388,6 @@
               <img src="assets/store/google-play-badge.svg" alt="Get it on Google Play" class="store-badge-img" loading="lazy">
             </a>
             <a href="privacy.html#flowline" class="text-link">Privacy policy</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- SPLITLINE -->
-      <article class="game-card" id="splitline">
-        <div class="game-card-visual">
-          <div class="game-preview preview-splitline">
-            <div class="shots" data-shots role="region" aria-label="Splitline screenshots">
-              <div class="shots-track" tabindex="0">
-                <img src="assets/splitline/one_tap.jpg" alt="One tap, two sides: the ball jumps across the line" width="540" height="960" loading="lazy">
-                <img src="assets/splitline/fever.jpg" alt="Fever mode: the ball on fire smashing through blocks" width="540" height="960" loading="lazy">
-                <img src="assets/splitline/portals.jpg" alt="Warping through a portal from one side to the other" width="540" height="960" loading="lazy">
-                <img src="assets/splitline/hazards.jpg" alt="Dodging spikes, walls and other hazards" width="540" height="960" loading="lazy">
-                <img src="assets/splitline/powerups.jpg" alt="Power-ups: shield, slow-mo, double jump and magnet" width="540" height="960" loading="lazy">
-                <img src="assets/splitline/worlds.jpg" alt="Eleven toy worlds to unlock with coins" width="540" height="960" loading="lazy">
-                <img src="assets/splitline/how_long.jpg" alt="The run-over screen with seconds survived" width="540" height="960" loading="lazy">
-              </div>
-              <button class="shots-btn shots-prev" type="button" aria-label="Previous screenshot">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </button>
-              <button class="shots-btn shots-next" type="button" aria-label="Next screenshot">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </button>
-            </div>
-          </div>
-        </div>
-        <div class="game-card-body">
-          <div class="game-head">
-            <img class="game-icon" src="assets/splitline/icon-192.png" alt="" width="64" height="64" loading="lazy">
-            <div>
-              <h3 class="game-title">Splitline</h3>
-              <div class="game-subtitle">One tap survival</div>
-            </div>
-          </div>
-          <div class="game-meta">
-            <span class="game-tag">Arcade</span>
-            <span class="game-tag">One tap</span>
-            <span class="game-tag">Free</span>
-          </div>
-          <p class="game-desc">
-            One tap. Two sides. Gravity pulls you back. Jump away from the center line,
-            curve through the gap, and survive as long as you can.
-            A one-button arcade game that's easy to learn and hard to master.
-          </p>
-          <div class="game-details">
-            <div class="game-detail">
-              <span class="detail-label">Platform</span>
-              <span class="detail-value">Android</span>
-            </div>
-            <div class="game-detail">
-              <span class="detail-label">Genre</span>
-              <span class="detail-value">Arcade survival</span>
-            </div>
-            <div class="game-detail">
-              <span class="detail-label">Price</span>
-              <span class="detail-value">Free to play</span>
-            </div>
-          </div>
-          <div class="game-actions">
-            <a href="https://play.google.com/store/apps/details?id=site.akkaris.splitline" class="store-badge-link"
-               aria-label="Get Splitline on Google Play" target="_blank" rel="noopener noreferrer">
-              <img src="assets/store/google-play-badge.svg" alt="Get it on Google Play" class="store-badge-img" loading="lazy">
-            </a>
-            <a href="privacy.html#splitline" class="text-link">Privacy policy</a>
           </div>
         </div>
       </article>
