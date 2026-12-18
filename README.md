@@ -39,8 +39,9 @@ collections, a daily puzzle, three stars per level, hints and optional rewarded 
 Smoke Streets is a one-thumb car drift game: endless streets through five worlds, chasing the
 high score, with boost pads, cones to smash, missions and 15 cars to unlock.
 
-Fruit Quest is a relaxing triple tile match puzzle: 200 levels across ten fruit worlds, hidden fruit,
-a star clock with no time limit, boosters and a daily puzzle (version 2.0 replaced the earlier archery game).
+Fruit Quest is an archery puzzle: aim a bow and pop every fruit across 240 levels in eight worlds,
+with chain reactions (ropes, boulders, TNT), fire, split and bomb arrows, portals and eight bows to
+collect. Version 3.0 replaced the tile-matching game on the same Google Play listing.
 
 ## Adding a game
 
