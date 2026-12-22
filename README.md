@@ -54,3 +54,6 @@ collect. Version 3.0 replaced the tile-matching game on the same Google Play lis
 3. Copy a `game-card` article in `index.html` (newest game first, with the green `game-badge`;
    give the card an `#id` accent in `style.css`). The `data-shots` strip needs no extra script. Add a
    `privacy-game-block` in `privacy.html`, then add it to the privacy page's quick links.
+4. Header: the newest game. A 432×768, 10 s muted loop without captions (`gameplay.mp4` + `gameplay-poster.jpg`),
+   a 720×480 cut-out car (`car.png`, from cop-panic-content/tools/site_car.py), the button, the score sticker
+   and `og:image` (the feature graphic).
