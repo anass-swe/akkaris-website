@@ -44,6 +44,14 @@ Fruit Quest is an archery puzzle: aim a bow and pop every fruit across 240 level
 with chain reactions (ropes, boulders, TNT), fire, split and bomb arrows, portals and eight bows to
 collect. Version 3.0 replaced the tile-matching game on the same Google Play listing.
 
+## Cop Panic's page
+
+`cop-panic/` (English) and its `fr`, `es`, `pt` and `ar` folders are written by `cop-panic-content/tools/site_page.py`: change the
+texts there and run it again, not the HTML. `cop-panic/page.css` and `cop-panic/page.js` (everything that moves: the spray can scene,
+repainting the cars) are by hand. Pictures, clips, trailers and the press kit are in `assets/coppanic/page/`: films and share
+pictures by `cop-panic-content/tools/site_media.sh`, everything else by `site_art.py` (Blender) then `site_moving.sh`.
+When the texts change, set `UPDATED` in `site_page.py` and `lastmod` in `sitemap.xml`.
+
 ## Adding a game
 
 1. Screenshots: 1080×1920 store shots converted with
